@@ -1,0 +1,12 @@
+# Arduino build and editor files
+build/
+.cache/
+.vscode/
+*.elf
+*.hex
+*.bin
+*.map
+
+# Local secrets/configuration
+secrets.h
+credentials.h
